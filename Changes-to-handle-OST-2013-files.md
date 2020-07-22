@@ -7,7 +7,7 @@ My starting point was [this blog entry called "OST 2013 File Format - The Missin
    * The size of the rgEntries field is increased to 4056
    * The cEnt and cEntMax fields widened to two bytes since they now have to have a higher range.
 3. BBTEntry has a new field to indicate the expanded size of a block for compressed blocks. (If the expanded size and the actual size are the same, the block is not expanded). ([ab166ae](https://github.com/Jmcleodfoss/pstreader/commit/ab166aec1a604e6b6fdab53b316901926b6e6fbc#diff-68c357e27735575b7b9179299ee2178f))
-4. The block size increase to 65512 bytes
+4. The block size is increased to 65512 bytes ([efada4c](https://github.com/Jmcleodfoss/pstreader/commit/efada4c207932f2034918080390800942a740744#diff-68c357e27735575b7b9179299ee2178f))
 5. Blocks can be zip-compressed
 6. Block trailer size has increased to 24 bytes
 7. HID has three new 1-bit fields which cannibalizes part of the hidBlockIndex field. (The meanings of these flags is not documented.)
