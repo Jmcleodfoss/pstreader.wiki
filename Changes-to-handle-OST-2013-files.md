@@ -10,7 +10,7 @@ My starting point was [this blog entry called "OST 2013 File Format - The Missin
 4. The block size is increased to 65512 bytes ([efada4c](https://github.com/Jmcleodfoss/pstreader/commit/efada4c207932f2034918080390800942a740744#diff-68c357e27735575b7b9179299ee2178f))
 5. Blocks can be zip-compressed
 6. Block trailer size has increased to 24 bytes ([9b954a0](https://github.com/Jmcleodfoss/pstreader/commit/9b954a0845322b402ffefed84b6a19a2d0bce327#diff-68c357e27735575b7b9179299ee2178f))
-7. HID has three new 1-bit fields which cannibalizes part of the hidBlockIndex field. (The meanings of these flags is not documented.)
+7. HID has three new 1-bit fields which cannibalizes part of the hidBlockIndex field. (The meanings of these flags is not documented.) ([336b799](https://github.com/Jmcleodfoss/pstreader/commit/336b799d3d36ce677da40e8bd69ebdbc58304726#diff-68c357e27735575b7b9179299ee2178f))
 8. Blocks are aligned on 512-byte boundaries instead of 64-byte boundaries ([17a13ae](https://github.com/Jmcleodfoss/pstreader/commit/17a13ae1a84c4dc63ce4358574fb436d963736db#diff-68c357e27735575b7b9179299ee2178f))
 
 In addition to the changes listed there, I found the following differences:
