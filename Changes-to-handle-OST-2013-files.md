@@ -3,7 +3,7 @@ With Outlook 2013, Microsoft changed the format used for OST (and NST) files to 
 My starting point was [this blog entry called "OST 2013 File Format - The Missing Documentation"](https://blog.mythicsoft.com/ost-2013-file-format-the-missing-documentation/).
 
 1. In the file header, the value of wVer is 0x24. ([084c968](https://github.com/Jmcleodfoss/pstreader/commit/084c968dd6e9ef6c5207f344b562a79005b1c159#diff-03026718282b7aad98896e5d91b8c194))
-2. The number of entries in the BTPage structure is increased to 4056, requiring the following changes (2c239ac](https://github.com/Jmcleodfoss/pstreader/commit/2c239ac752facfc19bdcb333fc9a0741261c27d0#diff-68c357e27735575b7b9179299ee2178f)):
+2. The number of entries in the BTPage structure is increased to 4056, requiring the following changes ([2c239ac](https://github.com/Jmcleodfoss/pstreader/commit/2c239ac752facfc19bdcb333fc9a0741261c27d0#diff-68c357e27735575b7b9179299ee2178f)):
    * The size of the rgEntries field is increased to 4056
    * The cEnt and cEntMax fields widened to two bytes since they now have to have a higher range.
 3. BBTEntry has a new field to indicate the expanded size of a block for compressed blocks. (If the expanded size and the actual size are the same, the block is not expanded). ([ab166ae](https://github.com/Jmcleodfoss/pstreader/commit/ab166aec1a604e6b6fdab53b316901926b6e6fbc#diff-68c357e27735575b7b9179299ee2178f))
