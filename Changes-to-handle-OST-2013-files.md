@@ -11,7 +11,7 @@ My starting point was [this blog entry called "OST 2013 File Format - The Missin
 5. Blocks can be zip-compressed
 6. Block trailer size has increased to 24 bytes
 7. HID has three new 1-bit fields which cannibalizes part of the hidBlockIndex field. (The meanings of these flags is not documented.)
-8. Blocks are aligned on 512-byte boundaries instead of 64-byte boundaries
+8. Blocks are aligned on 512-byte boundaries instead of 64-byte boundaries ([17a13ae](https://github.com/Jmcleodfoss/pstreader/commit/17a13ae1a84c4dc63ce4358574fb436d963736db#diff-68c357e27735575b7b9179299ee2178f))
 
 In addition to the changes listed there, I found the following differences:
 1. It is possible for a folder to have a non-zero content count but not have an associated Contents Table. This was observed with the "Reminders", "To-Do Search", and "Contact Search" folders under the "Finder" folder. ([3f199b8](https://github.com/Jmcleodfoss/pstreader/commit/3f199b8a45e422fba2eeea2515e92d88b2f3cf2e#diff-d2f9237557765b234726aa468b5ed9cb))
