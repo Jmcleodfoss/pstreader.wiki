@@ -1,1 +1,1 @@
-Welcome to the pstreader wiki!
+This wiki contains some development and implementation notes.
